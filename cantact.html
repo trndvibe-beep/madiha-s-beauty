@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>MADIHA'S BEAUTY - Contact</title>
+
+<style>
+
+body{
+margin:0;
+font-family:'Segoe UI',sans-serif;
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+background:linear-gradient(135deg,#d1679c,#ff99cc);
+}
+
+/* GLASS CARD */
+
+.contact-card{
+
+background:rgba(255,255,255,0.2);
+backdrop-filter:blur(10px);
+padding:40px;
+border-radius:20px;
+width:350px;
+box-shadow:0 10px 30px rgba(0,0,0,0.2);
+text-align:center;
+}
+
+/* TITLE */
+
+.contact-card h2{
+color:white;
+margin-bottom:25px;
+}
+
+/* FORM GROUP */
+
+.form-group{
+position:relative;
+margin-bottom:25px;
+}
+
+/* INPUT */
+
+.form-group input,
+.form-group textarea{
+
+width:100%;
+padding:12px;
+border:none;
+border-radius:8px;
+outline:none;
+font-size:15px;
+}
+
+/* LABEL */
+
+.form-group label{
+
+position:absolute;
+left:12px;
+top:12px;
+color:#777;
+font-size:14px;
+pointer-events:none;
+transition:.3s;
+}
+
+/* ANIMATION */
+
+.form-group input:focus + label,
+.form-group input:not(:placeholder-shown) + label,
+.form-group textarea:focus + label,
+.form-group textarea:not(:placeholder-shown) + label{
+
+top:-10px;
+left:10px;
+background:rgb(226, 204, 204);
+padding:0 6px;
+font-size:12px;
+color:#ff4da6;
+
+}
+
+/* TEXTAREA */
+
+textarea{
+height:100px;
+resize:none;
+}
+
+/* BUTTON */
+
+button{
+
+width:100%;
+padding:12px;
+border:none;
+border-radius:8px;
+background:#ff4da6;
+color:rgb(233, 205, 205);
+font-size:16px;
+cursor:pointer;
+transition:.3s;
+
+}
+
+button:hover{
+
+background:#b45f8a;
+transform:scale(1.05);
+
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="contact-card">
+
+<h2>Contact MADIHA'S BEAUTY</h2>
+
+<form>
+
+<div class="form-group">
+<input type="text" required placeholder=" ">
+<label>Your Name</label>
+</div>
+
+<div class="form-group">
+<input type="email" required placeholder=" ">
+<label>Your Email</label>
+</div>
+
+<div class="form-group">
+<textarea required placeholder=" "></textarea>
+<label>Your Message</label>
+</div>
+
+<button>Send Message</button>
+
+</form>
+
+</div>
+
+</body>
+</html>

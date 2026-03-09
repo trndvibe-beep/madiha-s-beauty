@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>MADIHA'S BEAUTY</title>
+
+<style>
+
+body{
+margin:0;
+font-family:'Segoe UI',sans-serif;
+background:linear-gradient(135deg,#ffe6f2,#ffd6eb,#fff5fa);
+}
+
+/* HEADER */
+
+header{
+background:linear-gradient(45deg,#ff4da6,#ff80bf);
+padding:20px 50px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+color:white;
+flex-wrap:wrap;
+}
+
+header h1{
+margin:0;
+font-size:30px;
+letter-spacing:2px;
+}
+
+nav a{
+text-decoration:none;
+color:white;
+margin:0 12px;
+font-size:18px;
+font-weight:bold;
+}
+
+nav a:hover{
+color:#ffe6f2;
+}
+
+/* BANNER */
+
+.banner{
+width:100%;
+height:400px;
+overflow:hidden;
+}
+
+.banner img{
+width:100%;
+height:100%;
+object-fit:cover;
+display:block;
+}
+
+/* TITLES */
+
+.title{
+text-align:center;
+font-size:36px;
+margin:50px 0 20px;
+color:#cc0066;
+}
+
+/* PRODUCTS */
+
+.products{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:35px;
+padding:40px 60px;
+}
+
+.card{
+background:white;
+border-radius:15px;
+padding:20px;
+text-align:center;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+transition:.3s;
+}
+
+.card img{
+width:100%;
+height:220px;
+object-fit:cover;
+border-radius:10px;
+}
+
+.card:hover{
+transform:translateY(-8px);
+box-shadow:0 10px 25px rgba(0,0,0,0.2);
+}
+
+.card h3{
+margin:12px 0 5px;
+color:#ff3399;
+}
+
+.card p{
+font-weight:bold;
+color:#cc0066;
+}
+
+/* CONTACT */
+
+.contact{
+width:400px;
+max-width:90%;
+margin:40px auto;
+display:flex;
+flex-direction:column;
+gap:15px;
+}
+
+.contact input,
+.contact textarea{
+padding:12px;
+border:1px solid #ffb3d9;
+border-radius:8px;
+}
+
+.contact button{
+padding:12px;
+background:#ff4da6;
+color:white;
+border:none;
+border-radius:8px;
+font-size:16px;
+cursor:pointer;
+}
+
+.contact button:hover{
+background:#e60073;
+}
+
+/* FOOTER */
+
+footer{
+background:#ff4da6;
+color:white;
+text-align:center;
+padding:20px;
+margin-top:40px;
+}
+
+/* MOBILE */
+
+@media(max-width:900px){
+
+.products{
+grid-template-columns:repeat(2,1fr);
+}
+
+.banner{
+height:300px;
+}
+
+}
+
+@media(max-width:600px){
+
+.products{
+grid-template-columns:1fr;
+padding:20px;
+}
+
+header{
+flex-direction:column;
+gap:10px;
+}
+
+.banner{
+height:220px;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+<h1>MADIHA'S BEAUTY</h1>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="index.html">Products</a>
+<a href="cantact.html">Contact</a>
+</nav>
+
+</header>
+
+<!-- BANNER 1 -->
+
+<div class="banner">
+<img src="banner1.png">
+</div>
+
+<h2 class="title">Perfumes</h2>
+
+<div class="products">
+
+<div class="card">
+<img src="per1.jpg">
+<h3>Royal Perfume</h3>
+<p>$25</p>
+</div>
+
+<div class="card">
+<img src="per2.jpg">
+<h3>Luxury Oud</h3>
+<p>$30</p>
+</div>
+
+<div class="card">
+<img src="per3.jpg">
+<h3>Rose Mist</h3>
+<p>$22</p>
+</div>
+
+<div class="card">
+<img src="per4.jpg">
+<h3>Golden Night</h3>
+<p>$28</p>
+</div>
+
+<div class="card">
+<img src="per5.jpg">
+<h3>Fresh Bloom</h3>
+<p>$20</p>
+</div>
+
+<div class="card">
+<img src="per6.jpg">
+<h3>Ocean Touch</h3>
+<p>$26</p>
+</div>
+
+</div>
+
+<!-- BANNER 2 -->
+
+<div class="banner">
+<img src="banner2.png">
+</div>
+
+<h2 class="title">Skin Care</h2>
+
+<div class="products">
+
+<div class="card">
+<img src="face1.jpg">
+<h3>Face Wash</h3>
+<p>$12</p>
+</div>
+
+<div class="card">
+<img src="mos1.jpg">
+<h3>Moisturizer</h3>
+<p>$15</p>
+</div>
+
+<div class="card">
+<img src="ni1.jpg">
+<h3>Night Cream</h3>
+<p>$18</p>
+</div>
+
+<div class="card">
+<img src="su1.jpg">
+<h3>Sun Screen</h3>
+<p>$16</p>
+</div>
+
+<div class="card">
+<img src="c1.jpg">
+<h3>Glow Serum</h3>
+<p>$20</p>
+</div>
+
+<div class="card">
+<img src="s1.jpg">
+<h3>Face Scrub</h3>
+<p>$14</p>
+</div>
+
+</div>
+
+<!-- BANNER 3 -->
+
+<div class="banner">
+<img src="baner3.png">
+</div>
+
+<h2 class="title">Lipsticks</h2>
+
+<div class="products">
+
+<div class="card">
+<img src="red.jpg">
+<h3>Red Velvet</h3>
+<p>$10</p>
+</div>
+
+<div class="card">
+<img src="ppink.jpg">
+<h3>Pink Glow</h3>
+<p>$11</p>
+</div>
+
+<div class="card">
+<img src="ce.jpg">
+<h3>Cherry Kiss</h3>
+<p>$9</p>
+</div>
+
+<div class="card">
+<img src="nu.jpg">
+<h3>Nude Beauty</h3>
+<p>$12</p>
+</div>
+
+<div class="card">
+<img src="rose.jpg">
+<h3>Rose Pink</h3>
+<p>$10</p>
+</div>
+
+<div class="card">
+<img src="h.jpg">
+<h3>Dark Ruby</h3>
+<p>$13</p>
+</div>
+
+</div>
+
+<footer>
+<p>© 2026 MADIHA'S BEAUTY</p>
+</footer>
+
+</body>
+</html>
